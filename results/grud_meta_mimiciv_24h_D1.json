@@ -1,0 +1,111 @@
+{
+ "n_train": 28802,
+ "n_val": 3637,
+ "train_pos": 3313,
+ "pos_weight": null,
+ "selected": {
+  "hidden_size": 32,
+  "lr": 0.001,
+  "best_epoch": 9,
+  "val_auroc": 0.8702013895559183,
+  "history": [
+   {
+    "epoch": 1,
+    "train_loss": 0.336153077531644,
+    "val_auroc": 0.8352543783818397
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.2716861018231574,
+    "val_auroc": 0.8531258147289269
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.26272505536570945,
+    "val_auroc": 0.8589701368973294
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.2567858850479573,
+    "val_auroc": 0.8637925698246512
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.252981550517111,
+    "val_auroc": 0.8620049306822912
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.24997497136771168,
+    "val_auroc": 0.867502778654445
+   },
+   {
+    "epoch": 7,
+    "train_loss": 0.24720321077889398,
+    "val_auroc": 0.8684633011786983
+   },
+   {
+    "epoch": 8,
+    "train_loss": 0.2440967162933029,
+    "val_auroc": 0.86800743413941
+   },
+   {
+    "epoch": 9,
+    "train_loss": 0.243494942601162,
+    "val_auroc": 0.8702013895559183
+   },
+   {
+    "epoch": 10,
+    "train_loss": 0.24052488601263194,
+    "val_auroc": 0.8688299768407348
+   },
+   {
+    "epoch": 11,
+    "train_loss": 0.2367360364516637,
+    "val_auroc": 0.8689229798153053
+   },
+   {
+    "epoch": 12,
+    "train_loss": 0.23587603441262178,
+    "val_auroc": 0.8680737559327512
+   },
+   {
+    "epoch": 13,
+    "train_loss": 0.23374400765032796,
+    "val_auroc": 0.8674166365550479
+   },
+   {
+    "epoch": 14,
+    "train_loss": 0.23161786019752426,
+    "val_auroc": 0.8641500976531233
+   }
+  ]
+ },
+ "trials": [
+  {
+   "hidden_size": 32,
+   "lr": 0.001,
+   "best_epoch": 9,
+   "val_auroc": 0.8702013895559183
+  },
+  {
+   "hidden_size": 32,
+   "lr": 0.003,
+   "best_epoch": 6,
+   "val_auroc": 0.86902513062344
+  },
+  {
+   "hidden_size": 64,
+   "lr": 0.001,
+   "best_epoch": 6,
+   "val_auroc": 0.8681095849475448
+  },
+  {
+   "hidden_size": 64,
+   "lr": 0.003,
+   "best_epoch": 6,
+   "val_auroc": 0.8693353946451631
+  }
+ ],
+ "seconds": 619
+}

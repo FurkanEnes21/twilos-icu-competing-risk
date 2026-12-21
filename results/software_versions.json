@@ -1,0 +1,22 @@
+{
+ "python": "3.11.0",
+ "os": "Windows-10-10.0.26300-SP0",
+ "packages": {
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "scikit-learn": "1.7.2",
+  "xgboost": "3.2.0",
+  "torch": "2.5.1+cu121",
+  "pyarrow": "22.0.0",
+  "statsmodels": null,
+  "matplotlib": "3.10.9",
+  "requests": "2.32.5"
+ },
+ "cuda_available": true,
+ "torch_cuda": "12.1",
+ "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+ "ollama_version": "ollama version is 0.40.25",
+ "ollama_list": "NAME             ID              SIZE      MODIFIED      \nqwen2.5:7b       845dbda0ea48    4.7 GB    13 days ago      \ngemma3:4b        68ceab7e468a    3.4 GB    6 weeks ago      \nllama3:latest    365c0bd3c000    4.7 GB    12 months ago",
+ "nvidia_smi": "NVIDIA GeForce RTX 4050 Laptop GPU, 581.86, 6141 MiB"
+}

@@ -1,0 +1,27 @@
+{
+ "A_cases": {
+  "status": "ok",
+  "seconds": 5,
+  "finished": "2026-12-21 10:34:03"
+ },
+ "B_calibration": {
+  "status": "ok",
+  "seconds": 1,
+  "finished": "2026-12-21 10:34:03"
+ },
+ "C_matching": {
+  "status": "ok",
+  "seconds": 28,
+  "finished": "2026-12-21 10:34:31"
+ },
+ "D_ranks": {
+  "status": "ok",
+  "seconds": 359,
+  "finished": "2026-12-21 10:40:30"
+ },
+ "F_old": {
+  "status": "ok",
+  "seconds": 0,
+  "finished": "2026-12-21 10:40:30"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+ "numpy": "2.3.5",
+ "pandas": "2.3.3",
+ "scipy": "1.16.3",
+ "scikit_learn": "1.7.2",
+ "xgboost": "3.2.0",
+ "xgboost_build": {
+  "CUDA_VERSION": [
+   12,
+   9
+  ],
+  "USE_CUDA": true,
+  "USE_DLOPEN_NCCL": false,
+  "USE_FEDERATED": false,
+  "USE_NCCL": false,
+  "USE_NVCOMP": false,
+  "USE_OPENMP": true,
+  "USE_RMM": false
+ },
+ "torch": "2.5.1+cu121",
+ "torch_cuda": "12.1",
+ "torch_cuda_available": true,
+ "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+ "pyarrow": "22.0.0",
+ "nvidia_smi": "NVIDIA GeForce RTX 4050 Laptop GPU, 581.86, 6141 MiB",
+ "ollama_cli_version": "ollama version is 0.40.25",
+ "ollama_list": "NAME             ID              SIZE      MODIFIED      \nqwen2.5:7b       845dbda0ea48    4.7 GB    13 days ago      \ngemma3:4b        68ceab7e468a    3.4 GB    6 weeks ago      \nllama3:latest    365c0bd3c000    4.7 GB    12 months ago",
+ "ollama_api_version": {
+  "version": "0.40.25"
+ },
+ "ollama_api_tags": {
+  "models": [
+   {
+    "name": "qwen2.5:7b",
+    "model": "qwen2.5:7b",
+    "modified_at": "2026-12-07T14:53:35.6947778+03:00",
+    "size": 4683087332,
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "qwen2",
+     "families": [
+      "qwen2"
+     ],
+     "parameter_size": "7.6B",
+     "quantization_level": "Q4_K_M",
+     "context_length": 32768,
+     "embedding_length": 3584,
+     "runner": "ggml"
+    },
+    "capabilities": [
+     "completion",
+     "tools"
+    ]
+   },
+   {
+    "name": "gemma3:4b",
+    "model": "gemma3:4b",
+    "modified_at": "2026-11-05T13:23:08.8650641+03:00",
+    "size": 3350272403,
+    "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+    "details": {
+     "parent_model": "dhiltgen/gemma3:4b-it-q4_K_M-llamacpp",
+     "format": "gguf",
+     "family": "gemma3",
+     "families": [
+      "gemma3",
+      "clip"
+     ],
+     "parameter_size": "3.9B",
+     "quantization_level": "Q4_K_M",
+     "context_length": 131072,
+     "embedding_length": 2560,
+     "runner": "llamacpp"
+    },
+    "capabilities": [
+     "completion",
+     "vision"
+    ]
+   },
+   {
+    "name": "llama3:latest",
+    "model": "llama3:latest",
+    "modified_at": "2025-12-01T14:12:43.8651024+03:00",
+    "size": 4661224676,
+    "digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "llama",
+     "families": [
+      "llama"
+     ],
+     "parameter_size": "8.0B",
+     "quantization_level": "Q4_0",
+     "context_length": 8192,
+     "embedding_length": 4096,
+     "runner": "ggml"
+    },
+    "capabilities": [
+     "completion"
+    ]
+   }
+  ]
+ },
+ "llm_prediction_files": [
+  "gemma3_4b__fewshot.json",
+  "gemma3_4b__zeroshot.json",
+  "llama3_latest__fewshot.json",
+  "llama3_latest__zeroshot.json",
+  "qwen2.5_7b__fewshot.json",
+  "qwen2.5_7b__zeroshot.json"
+ ],
+ "run_llm_benchmark_v2_sha256": "d135ee4423116b297f6e7e0f9a8c300ccdfa760d32b4eb6cc7d7c7b632324f9d",
+ "xgboost_device_used_here": "cuda"
+}

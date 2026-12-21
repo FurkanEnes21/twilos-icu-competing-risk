@@ -1,0 +1,19 @@
+# Never commit MIMIC data or anything derived from it at patient level (PhysioNet DUA)
+*.parquet
+*.npz
+*.csv.gz
+*.jsonl
+mimic-iii-clinical-database-1.4/
+mimic-iv-2.2/
+data/
+feat/
+pred/
+preds/
+cache/
+raw_events*/
+check_extract/
+*_cache/
+llm_sample_audit.json
+*.log
+__pycache__/
+*.pyc

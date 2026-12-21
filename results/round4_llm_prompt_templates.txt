@@ -1,0 +1,104 @@
+LLM prompt templates (extracted verbatim from run_llm_benchmark_v2.py)
+sha256 of the script: d135ee4423116b297f6e7e0f9a8c300ccdfa760d32b4eb6cc7d7c7b632324f9d
+
+====================================================================================================
+SYSTEM PROMPT (sent as the Ollama 'system' field, identical for both arms)
+====================================================================================================
+You are an experienced ICU physician. You receive a summary of the first 24 hours of an adult ICU stay of a patient who is still in the ICU at hour 24 and who survived to hospital discharge. Estimate the probability (0.00-1.00) that the total ICU length of stay will exceed 7 days. Values are mean (min-max) over the first 24 hours; variables not listed were not measured. Respond ONLY with JSON: {"probability": <number between 0 and 1>}.
+
+====================================================================================================
+USER PROMPT - ZERO-SHOT (rendered with placeholders; {source_prevalence} = training-release prevalence)
+====================================================================================================
+In the reference population about 14% of such patients stay more than 7 days.
+
+Patient to assess: <CASE TEXT>
+
+JSON:
+
+====================================================================================================
+USER PROMPT - FEW-SHOT (k = 10: 5 prolonged + 5 not, nearest neighbours; rendered with placeholders)
+====================================================================================================
+In the reference population about 14% of such patients stay more than 7 days.
+
+Similar reference patients with known outcomes:
+Example 1: <EXAMPLE 1 TEXT>
+Outcome: ICU stay > 7 days
+
+Example 2: <EXAMPLE 2 TEXT>
+Outcome: ICU stay <= 7 days
+
+Example 3: <EXAMPLE 3 TEXT>
+Outcome: ICU stay > 7 days
+
+Example 4: <EXAMPLE 4 TEXT>
+Outcome: ICU stay <= 7 days
+
+Example 5: <EXAMPLE 5 TEXT>
+Outcome: ICU stay > 7 days
+
+Example 6: <EXAMPLE 6 TEXT>
+Outcome: ICU stay <= 7 days
+
+Example 7: <EXAMPLE 7 TEXT>
+Outcome: ICU stay > 7 days
+
+Example 8: <EXAMPLE 8 TEXT>
+Outcome: ICU stay <= 7 days
+
+Example 9: <EXAMPLE 9 TEXT>
+Outcome: ICU stay > 7 days
+
+Example 10: <EXAMPLE 10 TEXT>
+Outcome: ICU stay <= 7 days
+
+Patient to assess: <CASE TEXT>
+
+JSON:
+
+====================================================================================================
+NOTES
+====================================================================================================
+- The prevalence sentence uses each case's 'source_prevalence' field from llm_cases_24h.jsonl
+  (rendered above with 0.141 -> '14%'; values per direction: III->IV 0.141, IV->III 0.115).
+- Few-shot examples are listed in the order stored in llm_cases_24h.jsonl (not alternating as in the placeholder
+  rendering); 'prolonged' = 1 -> 'ICU stay > 7 days'.
+- Few-shot retry rule of this script: if the prompt exceeds the context window (and, in this version, also if the answer
+  has no explicitly labelled 'probability'), k is reduced by 2 (one prolonged + one non-prolonged example, see
+  trim_examples) and the request repeated; the k used is stored per case in preds/*.json ('k') when present.
+
+====================================================================================================
+EXAMPLE / CASE TEXT FORMAT
+====================================================================================================
+'; '-separated items: 'age <years> y'; 'male'|'female'; then per measured variable
+'<label> <mean> (<min>-<max>) <unit>' (or '<label> <value> <unit>' when min = max), 3 significant digits,
+values = mean (min-max) over the first 24 h; variables not measured are omitted.
+Outcome line of a few-shot example: 'Outcome: ICU stay > 7 days' or 'Outcome: ICU stay <= 7 days'.
+
+====================================================================================================
+SOURCE: prompt() and trim_examples()
+====================================================================================================
+def prompt(case, arm, k=None):
+    txt = (f"In the reference population about {case['source_prevalence']*100:.0f}% of such patients stay more than 7 days.\n\n")
+    if arm == "fewshot":
+        txt += "Similar reference patients with known outcomes:\n"
+        exs = case["examples"] if k is None else trim_examples(case["examples"], k)
+        for i, e in enumerate(exs, 1):
+            txt += f"Example {i}: {e['text']}\nOutcome: {'ICU stay > 7 days' if e['prolonged'] else 'ICU stay <= 7 days'}\n\n"
+    txt += f"Patient to assess: {case['case_text']}\n\nJSON:"
+    return txt
+
+def trim_examples(examples, k):
+    """Keep k examples, balanced: drop the last-listed prolonged and last-listed non-prolonged example in turn."""
+    ex = list(examples)
+    while len(ex) > k:
+        for flag in (1, 0):
+            idx = [i for i, e in enumerate(ex) if e["prolonged"] == flag]
+            if idx and len(ex) > k: ex.pop(idx[-1])
+    return ex
+
+====================================================================================================
+OLLAMA REQUEST (ask())
+====================================================================================================
+{"model": model, "system": SYSTEM, "prompt": text, "stream": False, "format": "json",
+            "keep_alive": "30m",
+            "options": {"temperature": 0.0, "seed": 42, "num_ctx": 8192 if arm == "fewshot" else 2048, "num_predict": 32}}

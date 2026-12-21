@@ -1,0 +1,66 @@
+{
+ "D1_LR": {
+  "params": {
+   "C": 2.0,
+   "l1_ratio": 0.2
+  },
+  "cv_logloss": 0.31853597439462306,
+  "seconds": 451
+ },
+ "D1_XGB": {
+  "params": {
+   "max_depth": 3,
+   "min_child_weight": 10
+  },
+  "cv_logloss": 0.3033508881678902,
+  "seconds": 414
+ },
+ "D2_LR": {
+  "params": {
+   "C": 2.0,
+   "l1_ratio": 0.2
+  },
+  "cv_logloss": 0.35207991274681233,
+  "seconds": 794
+ },
+ "D2_XGB": {
+  "params": {
+   "max_depth": 3,
+   "min_child_weight": 10
+  },
+  "cv_logloss": 0.33709946468742463,
+  "seconds": 542
+ },
+ "D3_LR": {
+  "params": {
+   "C": 2.0,
+   "l1_ratio": 0.2
+  },
+  "cv_logloss": 0.49329536138287544,
+  "seconds": 546
+ },
+ "D3_XGB": {
+  "params": {
+   "max_depth": 3,
+   "min_child_weight": 10
+  },
+  "cv_logloss": 0.46294364289042683,
+  "seconds": 310
+ },
+ "D4_LR": {
+  "params": {
+   "C": 0.5,
+   "l1_ratio": 0.8
+  },
+  "cv_logloss": 0.5456043648139641,
+  "seconds": 2294
+ },
+ "D4_XGB": {
+  "params": {
+   "max_depth": 5,
+   "min_child_weight": 10
+  },
+  "cv_logloss": 0.5319320896067219,
+  "seconds": 613
+ }
+}

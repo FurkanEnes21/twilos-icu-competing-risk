@@ -1,0 +1,3 @@
+source,at_risk,train_partition,removed_icu_death_by_day7,kept_icu_death_after_day7,kept_post_icu_hospital_death,n_train,n_pos_train,prevalence_train
+mimiciii,32419,25934,1220,661,833,24714,4139,0.16747592457716273
+mimiciv,40033,31983,1400,630,1087,30583,4194,0.1371350096458817

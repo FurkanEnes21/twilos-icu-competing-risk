@@ -1,0 +1,126 @@
+{
+ "n_train": 23220,
+ "n_val": 2883,
+ "train_pos": 3297,
+ "pos_weight": null,
+ "selected": {
+  "hidden_size": 32,
+  "lr": 0.003,
+  "best_epoch": 12,
+  "val_auroc": 0.862774057380687,
+  "history": [
+   {
+    "epoch": 1,
+    "train_loss": 0.3343664054209358,
+    "val_auroc": 0.834902310810411
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.2956978815265199,
+    "val_auroc": 0.8473676683794739
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.28907389195185096,
+    "val_auroc": 0.8528246525894292
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.28366791767154037,
+    "val_auroc": 0.8541117236890121
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.2794376837242071,
+    "val_auroc": 0.856860434152259
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.27496181467706843,
+    "val_auroc": 0.8550575483514643
+   },
+   {
+    "epoch": 7,
+    "train_loss": 0.2722094316250491,
+    "val_auroc": 0.8567302476502322
+   },
+   {
+    "epoch": 8,
+    "train_loss": 0.2691048535162986,
+    "val_auroc": 0.8583082658566173
+   },
+   {
+    "epoch": 9,
+    "train_loss": 0.265190946604033,
+    "val_auroc": 0.8564767784758316
+   },
+   {
+    "epoch": 10,
+    "train_loss": 0.2640543885522624,
+    "val_auroc": 0.861617172783131
+   },
+   {
+    "epoch": 11,
+    "train_loss": 0.2603692346303038,
+    "val_auroc": 0.8579768820332764
+   },
+   {
+    "epoch": 12,
+    "train_loss": 0.2567452666730741,
+    "val_auroc": 0.862774057380687
+   },
+   {
+    "epoch": 13,
+    "train_loss": 0.25659559130360604,
+    "val_auroc": 0.857698756324401
+   },
+   {
+    "epoch": 14,
+    "train_loss": 0.25294055230755114,
+    "val_auroc": 0.8565428579882239
+   },
+   {
+    "epoch": 15,
+    "train_loss": 0.24882586675918278,
+    "val_auroc": 0.8573703312851972
+   },
+   {
+    "epoch": 16,
+    "train_loss": 0.2464773244713012,
+    "val_auroc": 0.8568466264929531
+   },
+   {
+    "epoch": 17,
+    "train_loss": 0.24110959289558584,
+    "val_auroc": 0.8534647362243941
+   }
+  ]
+ },
+ "trials": [
+  {
+   "hidden_size": 32,
+   "lr": 0.001,
+   "best_epoch": 12,
+   "val_auroc": 0.8604731095835019
+  },
+  {
+   "hidden_size": 32,
+   "lr": 0.003,
+   "best_epoch": 12,
+   "val_auroc": 0.862774057380687
+  },
+  {
+   "hidden_size": 64,
+   "lr": 0.001,
+   "best_epoch": 9,
+   "val_auroc": 0.8613666623928673
+  },
+  {
+   "hidden_size": 64,
+   "lr": 0.003,
+   "best_epoch": 5,
+   "val_auroc": 0.861615200260373
+  }
+ ],
+ "seconds": 635
+}

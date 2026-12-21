@@ -1,0 +1,87 @@
+LLM SAMPLE AUDIT (step 15) - plain-language summary
+============================================================
+Aggregate results only; counts of 1-10 are shown as <11. No LLM was run. The program that built
+llm_v2/llm_cases_24h.jsonl is lost; everything below is inferred from the file and the study cohorts.
+
+--- III->IV ---
+Cases: n=500; found in new cohort {'n': 500, 'of': 500, 'share': 1.0}; hospital survivors {'n': 500, 'of': 500, 'share': 1.0};
+  at risk at 24 h {'n': 500, 'of': 500, 'share': 1.0}; prolonged (>7 d) {'n': 58, 'of': 500, 'share': 0.116}; overlap period {'n': 226, 'of': 500, 'share': 0.452};
+  partitions of the new cohort: train 0.782, test 0.114, val 0.104
+  source_prevalence field [0.141]; matching source populations: survivors_at_risk_all, survivors_at_risk_old_cohort
+  vs survivors_at_risk_all_partitions: prevalence 0.115, expected (stratified) 57.5, |diff| 0.5, consistent with stratified draw: True
+  vs survivors_at_risk_test: prevalence 0.1184, expected (stratified) 59.2, |diff| 1.2, consistent with stratified draw: False
+  vs survivors_at_risk_train: prevalence 0.115, expected (stratified) 57.5, |diff| 0.5, consistent with stratified draw: True
+  vs survivors_at_risk_old_cohort: prevalence 0.115, expected (stratified) 57.5, |diff| 0.5, consistent with stratified draw: True
+  vs all_at_risk: prevalence 0.1309, expected (stratified) 65.5, |diff| 7.5, consistent with stratified draw: False
+Text vs feature file (target, case's own stay): printed-value agreement 1.0; all values agree 1.0; identical re-rendering 1.0 (ignoring age 1.0)
+Examples: 5000 slots, 3044 distinct texts; prolonged per case {'5': 500};
+  unique match in SOURCE release 0.9901 (no match 0.0, ambiguous 0.0099);
+  unique match in TARGET release 0.2168; identical case/example text: slots 18, cases 18;
+  matched source examples: partitions train 0.8059, test 0.0985, val 0.0956; survivors 1.0; at risk 1.0; label agrees with LoS>7 d 1.0;
+  overlap period 0.5049; reuse: texts used in >1 case 0.2385, max cases per text 51
+  target-release matches that are the case stay itself: 54; same subject: 54; case texts also found in the source release: 75
+  NOTE: matched examples are not all from the source train partition (train share 0.8059)
+Similarity ranks of examples among same-class source survivors at risk (rank 1 = nearest):
+  space=full         case=text       : median rank 3 (IQR 2-4) of ~19923; share rank<=5 0.8824; exact 5-NN sets {'n': 11, 'of': 365, 'share': 0.0301}; median percentile rank 0.0003 (random sampling: median rank 3014, percentile 0.5, P(rank<=5) 0.00083)
+  space=full         case=featurefile: median rank 3 (IQR 2-4) of ~19923; share rank<=5 0.8824; exact 5-NN sets {'n': 11, 'of': 365, 'share': 0.0301}; median percentile rank 0.0003 (random sampling: median rank 3014, percentile 0.5, P(rank<=5) 0.00083)
+  space=mean_only    case=text       : median rank 6 (IQR 2-16) of ~19923; share rank<=5 0.4753; exact 5-NN sets {'n': '<11', 'of': 365, 'share': '<0.0301'}; median percentile rank 0.00075 (random sampling: median rank 3014, percentile 0.5, P(rank<=5) 0.00083)
+  space=mean_only    case=featurefile: median rank 6 (IQR 2-16) of ~19923; share rank<=5 0.4766; exact 5-NN sets {'n': '<11', 'of': 365, 'share': '<0.0301'}; median percentile rank 0.00075 (random sampling: median rank 3014, percentile 0.5, P(rank<=5) 0.00083)
+  space=mean_age_sex case=text       : median rank 6 (IQR 2-16) of ~19923; share rank<=5 0.4657; exact 5-NN sets {'n': 0, 'of': 365, 'share': 0.0}; median percentile rank 0.0007 (random sampling: median rank 3014, percentile 0.5, P(rank<=5) 0.00083)
+  space=mean_age_sex case=featurefile: median rank 6 (IQR 2-16) of ~19923; share rank<=5 0.4655; exact 5-NN sets {'n': 0, 'of': 365, 'share': 0.0}; median percentile rank 0.0007 (random sampling: median rank 3014, percentile 0.5, P(rank<=5) 0.00083)
+Order: class patterns {'0011010110': '<11', '0100101110': '<11', '0100001111': '<11', '1111000010': '<11', '0001011011': '<11', '0001001111': '<11', '0101001110': '<11', '1001101001': '<11', '0010001111': '<11', '1010011010': '<11'}
+  full: distances non-decreasing within class 0.0, overall 0.0
+  mean_only: distances non-decreasing within class 0.0, overall 0.0
+  mean_age_sex: distances non-decreasing within class 0.0, overall 0.0
+
+--- IV->III ---
+Cases: n=500; found in new cohort {'n': 500, 'of': 500, 'share': 1.0}; hospital survivors {'n': 500, 'of': 500, 'share': 1.0};
+  at risk at 24 h {'n': 500, 'of': 500, 'share': 1.0}; prolonged (>7 d) {'n': 71, 'of': 500, 'share': 0.142}; overlap period {'n': 216, 'of': 500, 'share': 0.432};
+  partitions of the new cohort: train 0.772, val 0.116, test 0.112
+  source_prevalence field [0.115]; matching source populations: survivors_at_risk_train, survivors_at_risk_all, survivors_at_risk_train_old_cohort, survivors_at_risk_old_cohort
+  vs survivors_at_risk_all_partitions: prevalence 0.1413, expected (stratified) 70.6, |diff| 0.4, consistent with stratified draw: True
+  vs survivors_at_risk_test: prevalence 0.1344, expected (stratified) 67.2, |diff| 3.8, consistent with stratified draw: False
+  vs survivors_at_risk_train: prevalence 0.142, expected (stratified) 71.0, |diff| 0.0, consistent with stratified draw: True
+  vs survivors_at_risk_old_cohort: prevalence 0.1413, expected (stratified) 70.6, |diff| 0.4, consistent with stratified draw: True
+  vs all_at_risk: prevalence 0.1596, expected (stratified) 79.8, |diff| 8.8, consistent with stratified draw: False
+Text vs feature file (target, case's own stay): printed-value agreement 1.0; all values agree 1.0; identical re-rendering 1.0 (ignoring age 1.0)
+Examples: 5000 slots, 3215 distinct texts; prolonged per case {'5': 500};
+  unique match in SOURCE release >0.9966 (no match <0.0034, ambiguous 0.0);
+  unique match in TARGET release 0.2003; identical case/example text: slots 26, cases 26;
+  matched source examples: partitions train 0.7993, test 0.1077, val 0.0931; survivors 1.0; at risk 1.0; label agrees with LoS>7 d 1.0;
+  overlap period 0.5239; reuse: texts used in >1 case 0.2143, max cases per text 49
+  target-release matches that are the case stay itself: 74; same subject: 74; case texts also found in the source release: 94
+  NOTE: matched examples are not all from the source train partition (train share 0.7993)
+Similarity ranks of examples among same-class source survivors at risk (rank 1 = nearest):
+  space=full         case=text       : median rank 3 (IQR 2-4) of ~3313; share rank<=5 0.8927; exact 5-NN sets {'n': 12, 'of': 497, 'share': 0.0241}; median percentile rank 0.0003 (random sampling: median rank 2933, percentile 0.5, P(rank<=5) 0.00085)
+  space=full         case=featurefile: median rank 3 (IQR 2-4) of ~3313; share rank<=5 0.8929; exact 5-NN sets {'n': 14, 'of': 497, 'share': 0.0282}; median percentile rank 0.0003 (random sampling: median rank 2933, percentile 0.5, P(rank<=5) 0.00085)
+  space=mean_only    case=text       : median rank 7 (IQR 3-17) of ~3313; share rank<=5 0.4441; exact 5-NN sets {'n': 0, 'of': 497, 'share': 0.0}; median percentile rank 0.00091 (random sampling: median rank 2933, percentile 0.5, P(rank<=5) 0.00085)
+  space=mean_only    case=featurefile: median rank 7 (IQR 3-17) of ~3313; share rank<=5 0.4435; exact 5-NN sets {'n': 0, 'of': 497, 'share': 0.0}; median percentile rank 0.00091 (random sampling: median rank 2933, percentile 0.5, P(rank<=5) 0.00085)
+  space=mean_age_sex case=text       : median rank 6 (IQR 3-17) of ~3313; share rank<=5 0.4553; exact 5-NN sets {'n': 0, 'of': 497, 'share': 0.0}; median percentile rank 0.00091 (random sampling: median rank 2933, percentile 0.5, P(rank<=5) 0.00085)
+  space=mean_age_sex case=featurefile: median rank 6 (IQR 3-17) of ~3313; share rank<=5 0.4565; exact 5-NN sets {'n': 0, 'of': 497, 'share': 0.0}; median percentile rank 0.00091 (random sampling: median rank 2933, percentile 0.5, P(rank<=5) 0.00085)
+Order: class patterns {'0101001011': '<11', '0001011101': '<11', '1110010010': '<11', '0001100111': '<11', '0111001010': '<11', '1001110010': '<11', '0101010101': '<11', '0101001110': '<11', '0110110001': '<11', '1110011000': '<11'}
+  full: distances non-decreasing within class 0.0, overall 0.0
+  mean_only: distances non-decreasing within class 0.0, overall 0.0
+  mean_age_sex: distances non-decreasing within class 0.0, overall 0.0
+
+ESTABLISHED (by these data):
+  + III->IV: all 500 cases are hospital survivors at risk at 24 h in the target release
+  + III->IV: prolonged count IS within +/-1 of a draw stratified on the outcome from all survivors at risk (expected 57.5)
+  + III->IV: the case texts were rendered from values that agree with jbi/feat/*_24h_agg.parquet to the printed precision (share 1.0)
+  + III->IV: share 0.9901 of distinct example texts identify exactly one stay of the SOURCE release
+  + III->IV: examples are far closer to the case than random same-class draws (median percentile rank 0.0003); this supports similarity-based selection, but none of the tested metrics reproduces the exact 5-nearest sets (best share rank<=5 0.8824)
+  + IV->III: all 500 cases are hospital survivors at risk at 24 h in the target release
+  + IV->III: prolonged count IS within +/-1 of a draw stratified on the outcome from all survivors at risk (expected 70.6)
+  + IV->III: the case texts were rendered from values that agree with jbi/feat/*_24h_agg.parquet to the printed precision (share 1.0)
+  + IV->III: share >0.9966 of distinct example texts identify exactly one stay of the SOURCE release
+  + IV->III: examples are far closer to the case than random same-class draws (median percentile rank 0.0003); this supports similarity-based selection, but none of the tested metrics reproduces the exact 5-nearest sets (best share rank<=5 0.8929)
+
+NOT ESTABLISHED / OPEN:
+  - III->IV: share 0.2168 of distinct example texts ALSO/ONLY match a TARGET-release stay - examine (possible leakage or overlap patients)
+  - III->IV: the exact distance metric / feature set / imputation used by the lost builder is not reproduced
+  - IV->III: share 0.2003 of distinct example texts ALSO/ONLY match a TARGET-release stay - examine (possible leakage or overlap patients)
+  - IV->III: the exact distance metric / feature set / imputation used by the lost builder is not reproduced
+  - The random seed, the exact sampling call and the exact distance definition of the lost builder cannot be recovered;
+    the statements above describe properties of the resulting file, not the code that produced it.
+  - Identity of the same patient ACROSS releases (MIMIC-III vs MIMIC-IV) can be detected only through identical texts;
+    the counts above are lower bounds for cross-release patient overlap.
+  - The old v1 sampling (academic_full_evaluation-based) was not re-run (see F_old_pipeline_files).

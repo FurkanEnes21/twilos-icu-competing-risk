@@ -1,0 +1,144 @@
+{
+ "R1": {
+  "status": "ok",
+  "files": [
+   "reviewer_24h_R1.csv"
+  ],
+  "rows": {
+   "R1": 24
+  },
+  "seconds": 188,
+  "bootstrap": 1000,
+  "bootstrap_slope": 300,
+  "finished": "2026-12-20 14:36:20"
+ },
+ "D1p_mimiciii_LR": {
+  "params": {
+   "C": 0.5,
+   "l1_ratio": 0.8
+  },
+  "cv_logloss": 0.31754380872279436,
+  "n_train": 24053,
+  "prevalence_train": 0.14459734752421735,
+  "n_icu_deaths_removed": 1881,
+  "seconds": 618
+ },
+ "D1p_mimiciii_XGB": {
+  "params": {
+   "max_depth": 3,
+   "min_child_weight": 10
+  },
+  "cv_logloss": 0.30958528627666837,
+  "n_train": 24053,
+  "prevalence_train": 0.14459734752421735,
+  "n_icu_deaths_removed": 1881,
+  "seconds": 503
+ },
+ "D1p_mimiciv_LR": {
+  "params": {
+   "C": 0.5,
+   "l1_ratio": 0.8
+  },
+  "cv_logloss": 0.28516184024251806,
+  "n_train": 29953,
+  "prevalence_train": 0.118986412045538,
+  "n_icu_deaths_removed": 2030,
+  "seconds": 709
+ },
+ "D1p_mimiciv_XGB": {
+  "params": {
+   "max_depth": 3,
+   "min_child_weight": 1
+  },
+  "cv_logloss": 0.2763936924731792,
+  "n_train": 29953,
+  "prevalence_train": 0.118986412045538,
+  "n_icu_deaths_removed": 2030,
+  "seconds": 354
+ },
+ "R2": {
+  "status": "ok",
+  "files": [
+   "reviewer_24h_R2.csv",
+   "reviewer_24h_R2_pairs.csv"
+  ],
+  "rows": {
+   "R2": 36,
+   "R2_pairs": 72
+  },
+  "seconds": 2572,
+  "bootstrap": 1000,
+  "bootstrap_slope": 300,
+  "finished": "2026-12-20 15:19:12"
+ },
+ "R3": {
+  "status": "ok",
+  "files": [
+   "reviewer_24h_R3.csv"
+  ],
+  "rows": {
+   "R3": 1275
+  },
+  "seconds": 5,
+  "bootstrap": 1000,
+  "bootstrap_slope": 300,
+  "finished": "2026-12-20 15:19:17"
+ },
+ "R4": {
+  "status": "ok",
+  "files": [
+   "reviewer_24h_R4.csv"
+  ],
+  "rows": {
+   "R4": 204
+  },
+  "seconds": 1298,
+  "bootstrap": 1000,
+  "bootstrap_slope": 300,
+  "finished": "2026-12-20 15:40:55"
+ },
+ "R5_checks": {
+  "n_cases": 1000,
+  "fewshot_cases_with_trimmed_examples": {
+   "gemma3_4b__fewshot": 7,
+   "llama3_latest__fewshot": 0,
+   "qwen2.5_7b__fewshot": 10
+  },
+  "cases_with_identical_example_text": 44,
+  "text_parts_parsed_share": 1.0,
+  "median_abs_diff_scaled_text_vs_featurefile": [
+   0.0,
+   0.0
+  ],
+  "all_found_in_cohort": true
+ },
+ "R5": {
+  "status": "ok",
+  "files": [
+   "reviewer_24h_R5.csv",
+   "reviewer_24h_R5_pairs.csv"
+  ],
+  "rows": {
+   "R5": 108,
+   "R5_pairs": 516
+  },
+  "seconds": 94,
+  "bootstrap": 1000,
+  "bootstrap_slope": 300,
+  "finished": "2026-12-20 15:42:28"
+ },
+ "R6": {
+  "status": "ok",
+  "files": [
+   "reviewer_R6_simulation.csv",
+   "../R6_derivation.md"
+  ],
+  "rows": {
+   "R6": 350
+  },
+  "seconds": 632,
+  "bootstrap": 1000,
+  "bootstrap_slope": 300,
+  "finished": "2026-12-20 15:53:01"
+ }
+}

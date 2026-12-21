@@ -1,0 +1,34 @@
+{
+ "mimiciii_lab": {
+  "rows_old": 70266,
+  "rows_new": 70266,
+  "stay_item_pairs": 21970,
+  "identical_pairs": 21970,
+  "only_in_old": 0,
+  "only_in_new": 0
+ },
+ "mimiciii_chart": {
+  "rows_old": 350861,
+  "rows_new": 350861,
+  "stay_item_pairs": 14604,
+  "identical_pairs": 14604,
+  "only_in_old": 0,
+  "only_in_new": 0
+ },
+ "mimiciv_lab": {
+  "rows_old": 71478,
+  "rows_new": 71478,
+  "stay_item_pairs": 22262,
+  "identical_pairs": 22262,
+  "only_in_old": 0,
+  "only_in_new": 0
+ },
+ "mimiciv_chart": {
+  "rows_old": 304622,
+  "rows_new": 304622,
+  "stay_item_pairs": 13034,
+  "identical_pairs": 13034,
+  "only_in_old": 0,
+  "only_in_new": 0
+ }
+}

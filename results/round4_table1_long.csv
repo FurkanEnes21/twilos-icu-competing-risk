@@ -1,0 +1,253 @@
+characteristic,level,n,display,release,partition,median,q1,q3,pct,column
+stays (n),,32419.0,32419,MIMIC-III,all,,,,,MIMIC-III | all
+"age, years, median (IQR)",,32419.0,66.0 (53.0-78.0),MIMIC-III,all,66.0,53.0,78.0,,MIMIC-III | all
+sex,male,18438.0,18438 (56.9%),MIMIC-III,all,,,,56.874055337919124,MIMIC-III | all
+sex,female,13981.0,13981 (43.1%),MIMIC-III,all,,,,43.125944662080876,MIMIC-III | all
+race/ethnicity,White,23096.0,23096 (71.2%),MIMIC-III,all,,,,71.2421727999013,MIMIC-III | all
+race/ethnicity,Black,2445.0,2445 (7.5%),MIMIC-III,all,,,,7.541873592646287,MIMIC-III | all
+race/ethnicity,Hispanic/Latino,1028.0,1028 (3.2%),MIMIC-III,all,,,,3.1709799808754124,MIMIC-III | all
+race/ethnicity,Asian,777.0,777 (2.4%),MIMIC-III,all,,,,2.3967426509145873,MIMIC-III | all
+race/ethnicity,Other/unknown,5073.0,5073 (15.6%),MIMIC-III,all,,,,15.64823097566242,MIMIC-III | all
+first care unit,CCU,4732.0,4732 (14.6%),MIMIC-III,all,,,,14.59637866683118,MIMIC-III | all
+first care unit,CSRU,6960.0,6960 (21.5%),MIMIC-III,all,,,,21.46889169931213,MIMIC-III | all
+first care unit,MICU,11138.0,11138 (34.4%),MIMIC-III,all,,,,34.356395940652085,MIMIC-III | all
+first care unit,SICU,5309.0,5309 (16.4%),MIMIC-III,all,,,,16.376199142478175,MIMIC-III | all
+first care unit,TSICU,4280.0,4280 (13.2%),MIMIC-III,all,,,,13.202134550726425,MIMIC-III | all
+era: MIMIC-III database source,both,74.0,74 (0.2%),MIMIC-III,all,,,,0.2282612048490083,MIMIC-III | all
+era: MIMIC-III database source,carevue,19020.0,19020 (58.7%),MIMIC-III,all,,,,58.66929886794781,MIMIC-III | all
+era: MIMIC-III database source,metavision,13325.0,13325 (41.1%),MIMIC-III,all,,,,41.102439927203186,MIMIC-III | all
+state at day 7,left ICU alive,25718.0,25718 (79.3%),MIMIC-III,all,,,,79.3300225176594,MIMIC-III | all
+state at day 7,died in ICU,1527.0,1527 (4.7%),MIMIC-III,all,,,,4.710200808168049,MIMIC-III | all
+state at day 7,still in ICU (prolonged),5174.0,5174 (16.0%),MIMIC-III,all,,,,15.959776674172554,MIMIC-III | all
+"ICU length of stay, days, median (IQR)",,32419.0,2.5 (1.6-4.8),MIMIC-III,all,2.5261921296296297,1.6060532407407409,4.8098784722222225,,MIMIC-III | all
+ICU death (any time),yes,2372.0,2372 (7.3%),MIMIC-III,all,,,,7.316696998673617,MIMIC-III | all
+ICU death (any time),no,30047.0,30047 (92.7%),MIMIC-III,all,,,,92.68330300132638,MIMIC-III | all
+hospital death after ICU discharge,yes,1028.0,1028 (3.2%),MIMIC-III,all,,,,3.1709799808754124,MIMIC-III | all
+hospital death after ICU discharge,no,31391.0,31391 (96.8%),MIMIC-III,all,,,,96.82902001912458,MIMIC-III | all
+alive at hospital discharge,yes,29019.0,29019 (89.5%),MIMIC-III,all,,,,89.51232302045096,MIMIC-III | all
+alive at hospital discharge,no,3400.0,3400 (10.5%),MIMIC-III,all,,,,10.48767697954903,MIMIC-III | all
+admission period,overlap-free,19020.0,19020 (58.7%),MIMIC-III,all,,,,58.66929886794781,MIMIC-III | all
+admission period,2008-2012 overlap period (estimated),13399.0,13399 (41.3%),MIMIC-III,all,,,,41.33070113205219,MIMIC-III | all
+stays (n),,25934.0,25934,MIMIC-III,train,,,,,MIMIC-III | train
+"age, years, median (IQR)",,25934.0,66.0 (53.0-78.0),MIMIC-III,train,66.0,53.0,78.0,,MIMIC-III | train
+sex,male,14759.0,14759 (56.9%),MIMIC-III,train,,,,56.90984807588494,MIMIC-III | train
+sex,female,11175.0,11175 (43.1%),MIMIC-III,train,,,,43.09015192411506,MIMIC-III | train
+race/ethnicity,White,18470.0,18470 (71.2%),MIMIC-III,train,,,,71.21924886249711,MIMIC-III | train
+race/ethnicity,Black,1952.0,1952 (7.5%),MIMIC-III,train,,,,7.526798796946094,MIMIC-III | train
+race/ethnicity,Hispanic/Latino,816.0,816 (3.1%),MIMIC-III,train,,,,3.146448677411892,MIMIC-III | train
+race/ethnicity,Asian,624.0,624 (2.4%),MIMIC-III,train,,,,2.4061078121385053,MIMIC-III | train
+race/ethnicity,Other/unknown,4072.0,4072 (15.7%),MIMIC-III,train,,,,15.701395851006401,MIMIC-III | train
+first care unit,CCU,3863.0,3863 (14.9%),MIMIC-III,train,,,,14.895503971620267,MIMIC-III | train
+first care unit,CSRU,5553.0,5553 (21.4%),MIMIC-III,train,,,,21.41204596282872,MIMIC-III | train
+first care unit,MICU,8927.0,8927 (34.4%),MIMIC-III,train,,,,34.42199429320583,MIMIC-III | train
+first care unit,SICU,4213.0,4213 (16.2%),MIMIC-III,train,,,,16.245083673941544,MIMIC-III | train
+first care unit,TSICU,3378.0,3378 (13.0%),MIMIC-III,train,,,,13.02537209840364,MIMIC-III | train
+era: MIMIC-III database source,both,57.0,57 (0.2%),MIMIC-III,train,,,,0.21978869437803655,MIMIC-III | train
+era: MIMIC-III database source,carevue,15212.0,15212 (58.7%),MIMIC-III,train,,,,58.656589804889336,MIMIC-III | train
+era: MIMIC-III database source,metavision,10665.0,10665 (41.1%),MIMIC-III,train,,,,41.12362150073263,MIMIC-III | train
+state at day 7,left ICU alive,20575.0,20575 (79.3%),MIMIC-III,train,,,,79.33600678645793,MIMIC-III | train
+state at day 7,died in ICU,1220.0,1220 (4.7%),MIMIC-III,train,,,,4.704249248091308,MIMIC-III | train
+state at day 7,still in ICU (prolonged),4139.0,4139 (16.0%),MIMIC-III,train,,,,15.959743965450759,MIMIC-III | train
+"ICU length of stay, days, median (IQR)",,25934.0,2.5 (1.6-4.8),MIMIC-III,train,2.517951388888889,1.6013715277777778,4.795295138888889,,MIMIC-III | train
+ICU death (any time),yes,1881.0,1881 (7.3%),MIMIC-III,train,,,,7.253026914475206,MIMIC-III | train
+ICU death (any time),no,24053.0,24053 (92.7%),MIMIC-III,train,,,,92.7469730855248,MIMIC-III | train
+hospital death after ICU discharge,yes,833.0,833 (3.2%),MIMIC-III,train,,,,3.2119996915246394,MIMIC-III | train
+hospital death after ICU discharge,no,25101.0,25101 (96.8%),MIMIC-III,train,,,,96.78800030847536,MIMIC-III | train
+alive at hospital discharge,yes,23220.0,23220 (89.5%),MIMIC-III,train,,,,89.53497339400016,MIMIC-III | train
+alive at hospital discharge,no,2714.0,2714 (10.5%),MIMIC-III,train,,,,10.465026605999846,MIMIC-III | train
+admission period,overlap-free,15212.0,15212 (58.7%),MIMIC-III,train,,,,58.656589804889336,MIMIC-III | train
+admission period,2008-2012 overlap period (estimated),10722.0,10722 (41.3%),MIMIC-III,train,,,,41.343410195110664,MIMIC-III | train
+stays (n),,3220.0,3220,MIMIC-III,val,,,,,MIMIC-III | val
+"age, years, median (IQR)",,3220.0,66.0 (53.0-78.0),MIMIC-III,val,66.0,53.0,78.0,,MIMIC-III | val
+sex,male,1818.0,1818 (56.5%),MIMIC-III,val,,,,56.45962732919255,MIMIC-III | val
+sex,female,1402.0,1402 (43.5%),MIMIC-III,val,,,,43.54037267080745,MIMIC-III | val
+race/ethnicity,White,2318.0,2318 (72.0%),MIMIC-III,val,,,,71.98757763975155,MIMIC-III | val
+race/ethnicity,Black,241.0,241 (7.5%),MIMIC-III,val,,,,7.484472049689441,MIMIC-III | val
+race/ethnicity,Hispanic/Latino,91.0,91 (2.8%),MIMIC-III,val,,,,2.8260869565217392,MIMIC-III | val
+race/ethnicity,Asian,75.0,75 (2.3%),MIMIC-III,val,,,,2.329192546583851,MIMIC-III | val
+race/ethnicity,Other/unknown,495.0,495 (15.4%),MIMIC-III,val,,,,15.372670807453416,MIMIC-III | val
+first care unit,CCU,451.0,451 (14.0%),MIMIC-III,val,,,,14.006211180124224,MIMIC-III | val
+first care unit,CSRU,670.0,670 (20.8%),MIMIC-III,val,,,,20.80745341614907,MIMIC-III | val
+first care unit,MICU,1091.0,1091 (33.9%),MIMIC-III,val,,,,33.88198757763975,MIMIC-III | val
+first care unit,SICU,536.0,536 (16.6%),MIMIC-III,val,,,,16.645962732919255,MIMIC-III | val
+first care unit,TSICU,472.0,472 (14.7%),MIMIC-III,val,,,,14.658385093167702,MIMIC-III | val
+era: MIMIC-III database source,both,,<11,MIMIC-III,val,,,,,MIMIC-III | val
+era: MIMIC-III database source,carevue,1884.0,1884 (58.5%),MIMIC-III,val,,,,58.50931677018634,MIMIC-III | val
+era: MIMIC-III database source,metavision,,suppressed (complementary),MIMIC-III,val,,,,,MIMIC-III | val
+state at day 7,left ICU alive,2546.0,2546 (79.1%),MIMIC-III,val,,,,79.06832298136646,MIMIC-III | val
+state at day 7,died in ICU,156.0,156 (4.8%),MIMIC-III,val,,,,4.84472049689441,MIMIC-III | val
+state at day 7,still in ICU (prolonged),518.0,518 (16.1%),MIMIC-III,val,,,,16.08695652173913,MIMIC-III | val
+"ICU length of stay, days, median (IQR)",,3220.0,2.5 (1.6-4.9),MIMIC-III,val,2.537673611111111,1.6360908564814816,4.932184606481481,,MIMIC-III | val
+ICU death (any time),yes,243.0,243 (7.5%),MIMIC-III,val,,,,7.546583850931677,MIMIC-III | val
+ICU death (any time),no,2977.0,2977 (92.5%),MIMIC-III,val,,,,92.45341614906832,MIMIC-III | val
+hospital death after ICU discharge,yes,94.0,94 (2.9%),MIMIC-III,val,,,,2.919254658385093,MIMIC-III | val
+hospital death after ICU discharge,no,3126.0,3126 (97.1%),MIMIC-III,val,,,,97.0807453416149,MIMIC-III | val
+alive at hospital discharge,yes,2883.0,2883 (89.5%),MIMIC-III,val,,,,89.53416149068323,MIMIC-III | val
+alive at hospital discharge,no,337.0,337 (10.5%),MIMIC-III,val,,,,10.46583850931677,MIMIC-III | val
+admission period,overlap-free,1884.0,1884 (58.5%),MIMIC-III,val,,,,58.50931677018634,MIMIC-III | val
+admission period,2008-2012 overlap period (estimated),1336.0,1336 (41.5%),MIMIC-III,val,,,,41.49068322981366,MIMIC-III | val
+stays (n),,3265.0,3265,MIMIC-III,test,,,,,MIMIC-III | test
+"age, years, median (IQR)",,3265.0,66.0 (53.0-78.0),MIMIC-III,test,66.0,53.0,78.0,,MIMIC-III | test
+sex,male,1861.0,1861 (57.0%),MIMIC-III,test,,,,56.99846860643185,MIMIC-III | test
+sex,female,1404.0,1404 (43.0%),MIMIC-III,test,,,,43.00153139356815,MIMIC-III | test
+race/ethnicity,White,2308.0,2308 (70.7%),MIMIC-III,test,,,,70.68912710566616,MIMIC-III | test
+race/ethnicity,Black,252.0,252 (7.7%),MIMIC-III,test,,,,7.71822358346095,MIMIC-III | test
+race/ethnicity,Hispanic/Latino,121.0,121 (3.7%),MIMIC-III,test,,,,3.705972434915773,MIMIC-III | test
+race/ethnicity,Asian,78.0,78 (2.4%),MIMIC-III,test,,,,2.3889739663093414,MIMIC-III | test
+race/ethnicity,Other/unknown,506.0,506 (15.5%),MIMIC-III,test,,,,15.49770290964778,MIMIC-III | test
+first care unit,CCU,418.0,418 (12.8%),MIMIC-III,test,,,,12.802450229709034,MIMIC-III | test
+first care unit,CSRU,737.0,737 (22.6%),MIMIC-III,test,,,,22.572741194486984,MIMIC-III | test
+first care unit,MICU,1120.0,1120 (34.3%),MIMIC-III,test,,,,34.30321592649311,MIMIC-III | test
+first care unit,SICU,560.0,560 (17.2%),MIMIC-III,test,,,,17.151607963246555,MIMIC-III | test
+first care unit,TSICU,430.0,430 (13.2%),MIMIC-III,test,,,,13.169984686064318,MIMIC-III | test
+era: MIMIC-III database source,both,,<11,MIMIC-III,test,,,,,MIMIC-III | test
+era: MIMIC-III database source,carevue,1924.0,1924 (58.9%),MIMIC-III,test,,,,58.92802450229709,MIMIC-III | test
+era: MIMIC-III database source,metavision,,suppressed (complementary),MIMIC-III,test,,,,,MIMIC-III | test
+state at day 7,left ICU alive,2597.0,2597 (79.5%),MIMIC-III,test,,,,79.5405819295559,MIMIC-III | test
+state at day 7,died in ICU,151.0,151 (4.6%),MIMIC-III,test,,,,4.624808575803981,MIMIC-III | test
+state at day 7,still in ICU (prolonged),517.0,517 (15.8%),MIMIC-III,test,,,,15.834609494640123,MIMIC-III | test
+"ICU length of stay, days, median (IQR)",,3265.0,2.6 (1.6-4.8),MIMIC-III,test,2.5753935185185184,1.617662037037037,4.798078703703704,,MIMIC-III | test
+ICU death (any time),yes,248.0,248 (7.6%),MIMIC-III,test,,,,7.595712098009188,MIMIC-III | test
+ICU death (any time),no,3017.0,3017 (92.4%),MIMIC-III,test,,,,92.40428790199081,MIMIC-III | test
+hospital death after ICU discharge,yes,101.0,101 (3.1%),MIMIC-III,test,,,,3.0934150076569678,MIMIC-III | test
+hospital death after ICU discharge,no,3164.0,3164 (96.9%),MIMIC-III,test,,,,96.90658499234303,MIMIC-III | test
+alive at hospital discharge,yes,2916.0,2916 (89.3%),MIMIC-III,test,,,,89.31087289433384,MIMIC-III | test
+alive at hospital discharge,no,349.0,349 (10.7%),MIMIC-III,test,,,,10.689127105666156,MIMIC-III | test
+admission period,overlap-free,1924.0,1924 (58.9%),MIMIC-III,test,,,,58.92802450229709,MIMIC-III | test
+admission period,2008-2012 overlap period (estimated),1341.0,1341 (41.1%),MIMIC-III,test,,,,41.07197549770291,MIMIC-III | test
+stays (n),,40033.0,40033,MIMIC-IV,all,,,,,MIMIC-IV | all
+"age, years, median (IQR)",,40033.0,67.0 (55.0-78.0),MIMIC-IV,all,67.0,55.0,78.0,,MIMIC-IV | all
+sex,male,22663.0,22663 (56.6%),MIMIC-IV,all,,,,56.610796093223094,MIMIC-IV | all
+sex,female,17370.0,17370 (43.4%),MIMIC-IV,all,,,,43.389203906776906,MIMIC-IV | all
+race/ethnicity,White,26923.0,26923 (67.3%),MIMIC-IV,all,,,,67.25201708590413,MIMIC-IV | all
+race/ethnicity,Black,3476.0,3476 (8.7%),MIMIC-IV,all,,,,8.6828366597557,MIMIC-IV | all
+race/ethnicity,Hispanic/Latino,1357.0,1357 (3.4%),MIMIC-IV,all,,,,3.389703494616941,MIMIC-IV | all
+race/ethnicity,Asian,1156.0,1156 (2.9%),MIMIC-IV,all,,,,2.8876177153848075,MIMIC-IV | all
+race/ethnicity,Other/unknown,7121.0,7121 (17.8%),MIMIC-IV,all,,,,17.787825044338422,MIMIC-IV | all
+first care unit,Cardiac Vascular Intensive Care Unit (CVICU),8298.0,8298 (20.7%),MIMIC-IV,all,,,,20.727899482926585,MIMIC-IV | all
+first care unit,Coronary Care Unit (CCU),4519.0,4519 (11.3%),MIMIC-IV,all,,,,11.288187245522444,MIMIC-IV | all
+first care unit,Medical Intensive Care Unit (MICU),7042.0,7042 (17.6%),MIMIC-IV,all,,,,17.59048784752579,MIMIC-IV | all
+first care unit,Medical/Surgical Intensive Care Unit (MICU/SICU),6244.0,6244 (15.6%),MIMIC-IV,all,,,,15.597132365798217,MIMIC-IV | all
+first care unit,Neuro Intermediate,1222.0,1222 (3.1%),MIMIC-IV,all,,,,3.052481702595359,MIMIC-IV | all
+first care unit,Neuro Stepdown,508.0,508 (1.3%),MIMIC-IV,all,,,,1.268953113681213,MIMIC-IV | all
+first care unit,Neuro Surgical Intensive Care Unit (Neuro SICU),1172.0,1172 (2.9%),MIMIC-IV,all,,,,2.9275847425873653,MIMIC-IV | all
+first care unit,Surgical Intensive Care Unit (SICU),6082.0,6082 (15.2%),MIMIC-IV,all,,,,15.192466215372319,MIMIC-IV | all
+first care unit,Trauma SICU (TSICU),4946.0,4946 (12.4%),MIMIC-IV,all,,,,12.354807283990707,MIMIC-IV | all
+era: MIMIC-IV anchor_year_group,2008 - 2010,12309.0,12309 (30.7%),MIMIC-IV,all,,,,30.747133614767815,MIMIC-IV | all
+era: MIMIC-IV anchor_year_group,2011 - 2013,9537.0,9537 (23.8%),MIMIC-IV,all,,,,23.82284615192466,MIMIC-IV | all
+era: MIMIC-IV anchor_year_group,2014 - 2016,9574.0,9574 (23.9%),MIMIC-IV,all,,,,23.91526990233058,MIMIC-IV | all
+era: MIMIC-IV anchor_year_group,2017 - 2019,8613.0,8613 (21.5%),MIMIC-IV,all,,,,21.514750330976945,MIMIC-IV | all
+state at day 7,left ICU alive,33024.0,33024 (82.5%),MIMIC-IV,all,,,,82.49194414607949,MIMIC-IV | all
+state at day 7,died in ICU,1767.0,1767 (4.4%),MIMIC-IV,all,,,,4.413858566682487,MIMIC-IV | all
+state at day 7,still in ICU (prolonged),5242.0,5242 (13.1%),MIMIC-IV,all,,,,13.094197287238028,MIMIC-IV | all
+"ICU length of stay, days, median (IQR)",,40033.0,2.3 (1.5-4.2),MIMIC-IV,all,2.303900462962963,1.5078472222222221,4.222037037037037,,MIMIC-IV | all
+ICU death (any time),yes,2553.0,2553 (6.4%),MIMIC-IV,all,,,,6.377238778008143,MIMIC-IV | all
+ICU death (any time),no,37480.0,37480 (93.6%),MIMIC-IV,all,,,,93.62276122199185,MIMIC-IV | all
+hospital death after ICU discharge,yes,1343.0,1343 (3.4%),MIMIC-IV,all,,,,3.354732345814703,MIMIC-IV | all
+hospital death after ICU discharge,no,38690.0,38690 (96.6%),MIMIC-IV,all,,,,96.6452676541853,MIMIC-IV | all
+alive at hospital discharge,yes,36054.0,36054 (90.1%),MIMIC-IV,all,,,,90.06069992256388,MIMIC-IV | all
+alive at hospital discharge,no,3979.0,3979 (9.9%),MIMIC-IV,all,,,,9.939300077436116,MIMIC-IV | all
+admission period,overlap-free,22371.0,22371 (55.9%),MIMIC-IV,all,,,,55.88139784677641,MIMIC-IV | all
+admission period,2008-2012 overlap period (estimated),17662.0,17662 (44.1%),MIMIC-IV,all,,,,44.11860215322359,MIMIC-IV | all
+stays (n),,31983.0,31983,MIMIC-IV,train,,,,,MIMIC-IV | train
+"age, years, median (IQR)",,31983.0,67.0 (55.0-78.0),MIMIC-IV,train,67.0,55.0,78.0,,MIMIC-IV | train
+sex,male,18110.0,18110 (56.6%),MIMIC-IV,train,,,,56.62383141043679,MIMIC-IV | train
+sex,female,13873.0,13873 (43.4%),MIMIC-IV,train,,,,43.37616858956321,MIMIC-IV | train
+race/ethnicity,White,21495.0,21495 (67.2%),MIMIC-IV,train,,,,67.20757902635775,MIMIC-IV | train
+race/ethnicity,Black,2764.0,2764 (8.6%),MIMIC-IV,train,,,,8.642091110902667,MIMIC-IV | train
+race/ethnicity,Hispanic/Latino,1085.0,1085 (3.4%),MIMIC-IV,train,,,,3.3924272269643247,MIMIC-IV | train
+race/ethnicity,Asian,924.0,924 (2.9%),MIMIC-IV,train,,,,2.8890347997373604,MIMIC-IV | train
+race/ethnicity,Other/unknown,5715.0,5715 (17.9%),MIMIC-IV,train,,,,17.868867836037897,MIMIC-IV | train
+first care unit,Cardiac Vascular Intensive Care Unit (CVICU),6593.0,6593 (20.6%),MIMIC-IV,train,,,,20.614076227996122,MIMIC-IV | train
+first care unit,Coronary Care Unit (CCU),3586.0,3586 (11.2%),MIMIC-IV,train,,,,11.212206484694994,MIMIC-IV | train
+first care unit,Medical Intensive Care Unit (MICU),5656.0,5656 (17.7%),MIMIC-IV,train,,,,17.684394834755963,MIMIC-IV | train
+first care unit,Medical/Surgical Intensive Care Unit (MICU/SICU),5003.0,5003 (15.6%),MIMIC-IV,train,,,,15.642685176500015,MIMIC-IV | train
+first care unit,Neuro Intermediate,956.0,956 (3.0%),MIMIC-IV,train,,,,2.989087952975018,MIMIC-IV | train
+first care unit,Neuro Stepdown,404.0,404 (1.3%),MIMIC-IV,train,,,,1.263171059625426,MIMIC-IV | train
+first care unit,Neuro Surgical Intensive Care Unit (Neuro SICU),951.0,951 (3.0%),MIMIC-IV,train,,,,2.973454647781634,MIMIC-IV | train
+first care unit,Surgical Intensive Care Unit (SICU),4822.0,4822 (15.1%),MIMIC-IV,train,,,,15.076759528499515,MIMIC-IV | train
+first care unit,Trauma SICU (TSICU),4012.0,4012 (12.5%),MIMIC-IV,train,,,,12.54416408717131,MIMIC-IV | train
+era: MIMIC-IV anchor_year_group,2008 - 2010,9859.0,9859 (30.8%),MIMIC-IV,train,,,,30.82575118031454,MIMIC-IV | train
+era: MIMIC-IV anchor_year_group,2011 - 2013,7639.0,7639 (23.9%),MIMIC-IV,train,,,,23.884563674452053,MIMIC-IV | train
+era: MIMIC-IV anchor_year_group,2014 - 2016,7629.0,7629 (23.9%),MIMIC-IV,train,,,,23.853297064065284,MIMIC-IV | train
+era: MIMIC-IV anchor_year_group,2017 - 2019,6856.0,6856 (21.4%),MIMIC-IV,train,,,,21.436388081168122,MIMIC-IV | train
+state at day 7,left ICU alive,26389.0,26389 (82.5%),MIMIC-IV,train,,,,82.509458149642,MIMIC-IV | train
+state at day 7,died in ICU,1400.0,1400 (4.4%),MIMIC-IV,train,,,,4.377325454147516,MIMIC-IV | train
+state at day 7,still in ICU (prolonged),4194.0,4194 (13.1%),MIMIC-IV,train,,,,13.113216396210486,MIMIC-IV | train
+"ICU length of stay, days, median (IQR)",,31983.0,2.3 (1.5-4.2),MIMIC-IV,train,2.310486111111111,1.5136516203703705,4.232575231481482,,MIMIC-IV | train
+ICU death (any time),yes,2030.0,2030 (6.3%),MIMIC-IV,train,,,,6.347121908513898,MIMIC-IV | train
+ICU death (any time),no,29953.0,29953 (93.7%),MIMIC-IV,train,,,,93.6528780914861,MIMIC-IV | train
+hospital death after ICU discharge,yes,1087.0,1087 (3.4%),MIMIC-IV,train,,,,3.3986805490416785,MIMIC-IV | train
+hospital death after ICU discharge,no,30896.0,30896 (96.6%),MIMIC-IV,train,,,,96.60131945095833,MIMIC-IV | train
+alive at hospital discharge,yes,28802.0,28802 (90.1%),MIMIC-IV,train,,,,90.05409123596911,MIMIC-IV | train
+alive at hospital discharge,no,3181.0,3181 (9.9%),MIMIC-IV,train,,,,9.945908764030891,MIMIC-IV | train
+admission period,overlap-free,17867.0,17867 (55.9%),MIMIC-IV,train,,,,55.864052778038335,MIMIC-IV | train
+admission period,2008-2012 overlap period (estimated),14116.0,14116 (44.1%),MIMIC-IV,train,,,,44.135947221961665,MIMIC-IV | train
+stays (n),,4045.0,4045,MIMIC-IV,val,,,,,MIMIC-IV | val
+"age, years, median (IQR)",,4045.0,66.0 (54.0-78.0),MIMIC-IV,val,66.0,54.0,78.0,,MIMIC-IV | val
+sex,male,2279.0,2279 (56.3%),MIMIC-IV,val,,,,56.341161928306555,MIMIC-IV | val
+sex,female,1766.0,1766 (43.7%),MIMIC-IV,val,,,,43.658838071693445,MIMIC-IV | val
+race/ethnicity,White,2723.0,2723 (67.3%),MIMIC-IV,val,,,,67.31767614338689,MIMIC-IV | val
+race/ethnicity,Black,374.0,374 (9.2%),MIMIC-IV,val,,,,9.245982694684796,MIMIC-IV | val
+race/ethnicity,Hispanic/Latino,137.0,137 (3.4%),MIMIC-IV,val,,,,3.3868974042027196,MIMIC-IV | val
+race/ethnicity,Asian,114.0,114 (2.8%),MIMIC-IV,val,,,,2.818294190358467,MIMIC-IV | val
+race/ethnicity,Other/unknown,697.0,697 (17.2%),MIMIC-IV,val,,,,17.23114956736712,MIMIC-IV | val
+first care unit,Cardiac Vascular Intensive Care Unit (CVICU),880.0,880 (21.8%),MIMIC-IV,val,,,,21.755253399258343,MIMIC-IV | val
+first care unit,Coronary Care Unit (CCU),474.0,474 (11.7%),MIMIC-IV,val,,,,11.718170580964154,MIMIC-IV | val
+first care unit,Medical Intensive Care Unit (MICU),694.0,694 (17.2%),MIMIC-IV,val,,,,17.15698393077874,MIMIC-IV | val
+first care unit,Medical/Surgical Intensive Care Unit (MICU/SICU),627.0,627 (15.5%),MIMIC-IV,val,,,,15.500618046971569,MIMIC-IV | val
+first care unit,Neuro Intermediate,133.0,133 (3.3%),MIMIC-IV,val,,,,3.288009888751545,MIMIC-IV | val
+first care unit,Neuro Stepdown,63.0,63 (1.6%),MIMIC-IV,val,,,,1.557478368355995,MIMIC-IV | val
+first care unit,Neuro Surgical Intensive Care Unit (Neuro SICU),114.0,114 (2.8%),MIMIC-IV,val,,,,2.818294190358467,MIMIC-IV | val
+first care unit,Surgical Intensive Care Unit (SICU),616.0,616 (15.2%),MIMIC-IV,val,,,,15.22867737948084,MIMIC-IV | val
+first care unit,Trauma SICU (TSICU),444.0,444 (11.0%),MIMIC-IV,val,,,,10.976514215080346,MIMIC-IV | val
+era: MIMIC-IV anchor_year_group,2008 - 2010,1253.0,1253 (31.0%),MIMIC-IV,val,,,,30.976514215080346,MIMIC-IV | val
+era: MIMIC-IV anchor_year_group,2011 - 2013,941.0,941 (23.3%),MIMIC-IV,val,,,,23.26328800988875,MIMIC-IV | val
+era: MIMIC-IV anchor_year_group,2014 - 2016,980.0,980 (24.2%),MIMIC-IV,val,,,,24.2274412855377,MIMIC-IV | val
+era: MIMIC-IV anchor_year_group,2017 - 2019,871.0,871 (21.5%),MIMIC-IV,val,,,,21.532756489493202,MIMIC-IV | val
+state at day 7,left ICU alive,3340.0,3340 (82.6%),MIMIC-IV,val,,,,82.57107540173052,MIMIC-IV | val
+state at day 7,died in ICU,181.0,181 (4.5%),MIMIC-IV,val,,,,4.474660074165636,MIMIC-IV | val
+state at day 7,still in ICU (prolonged),524.0,524 (13.0%),MIMIC-IV,val,,,,12.954264524103833,MIMIC-IV | val
+"ICU length of stay, days, median (IQR)",,4045.0,2.3 (1.5-4.2),MIMIC-IV,val,2.2774305555555556,1.4816782407407407,4.151446759259259,,MIMIC-IV | val
+ICU death (any time),yes,267.0,267 (6.6%),MIMIC-IV,val,,,,6.600741656365884,MIMIC-IV | val
+ICU death (any time),no,3778.0,3778 (93.4%),MIMIC-IV,val,,,,93.39925834363412,MIMIC-IV | val
+hospital death after ICU discharge,yes,132.0,132 (3.3%),MIMIC-IV,val,,,,3.2632880098887513,MIMIC-IV | val
+hospital death after ICU discharge,no,3913.0,3913 (96.7%),MIMIC-IV,val,,,,96.73671199011125,MIMIC-IV | val
+alive at hospital discharge,yes,3637.0,3637 (89.9%),MIMIC-IV,val,,,,89.91347342398022,MIMIC-IV | val
+alive at hospital discharge,no,408.0,408 (10.1%),MIMIC-IV,val,,,,10.086526576019777,MIMIC-IV | val
+admission period,overlap-free,2267.0,2267 (56.0%),MIMIC-IV,val,,,,56.04449938195303,MIMIC-IV | val
+admission period,2008-2012 overlap period (estimated),1778.0,1778 (44.0%),MIMIC-IV,val,,,,43.95550061804697,MIMIC-IV | val
+stays (n),,4005.0,4005,MIMIC-IV,test,,,,,MIMIC-IV | test
+"age, years, median (IQR)",,4005.0,66.0 (54.0-77.0),MIMIC-IV,test,66.0,54.0,77.0,,MIMIC-IV | test
+sex,male,2274.0,2274 (56.8%),MIMIC-IV,test,,,,56.77902621722846,MIMIC-IV | test
+sex,female,1731.0,1731 (43.2%),MIMIC-IV,test,,,,43.22097378277154,MIMIC-IV | test
+race/ethnicity,White,2705.0,2705 (67.5%),MIMIC-IV,test,,,,67.54057428214732,MIMIC-IV | test
+race/ethnicity,Black,338.0,338 (8.4%),MIMIC-IV,test,,,,8.439450686641697,MIMIC-IV | test
+race/ethnicity,Hispanic/Latino,135.0,135 (3.4%),MIMIC-IV,test,,,,3.3707865168539324,MIMIC-IV | test
+race/ethnicity,Asian,118.0,118 (2.9%),MIMIC-IV,test,,,,2.9463171036204745,MIMIC-IV | test
+race/ethnicity,Other/unknown,709.0,709 (17.7%),MIMIC-IV,test,,,,17.70287141073658,MIMIC-IV | test
+first care unit,Cardiac Vascular Intensive Care Unit (CVICU),825.0,825 (20.6%),MIMIC-IV,test,,,,20.59925093632959,MIMIC-IV | test
+first care unit,Coronary Care Unit (CCU),459.0,459 (11.5%),MIMIC-IV,test,,,,11.460674157303371,MIMIC-IV | test
+first care unit,Medical Intensive Care Unit (MICU),692.0,692 (17.3%),MIMIC-IV,test,,,,17.27840199750312,MIMIC-IV | test
+first care unit,Medical/Surgical Intensive Care Unit (MICU/SICU),614.0,614 (15.3%),MIMIC-IV,test,,,,15.33083645443196,MIMIC-IV | test
+first care unit,Neuro Intermediate,133.0,133 (3.3%),MIMIC-IV,test,,,,3.320848938826467,MIMIC-IV | test
+first care unit,Neuro Stepdown,41.0,41 (1.0%),MIMIC-IV,test,,,,1.0237203495630463,MIMIC-IV | test
+first care unit,Neuro Surgical Intensive Care Unit (Neuro SICU),107.0,107 (2.7%),MIMIC-IV,test,,,,2.671660424469413,MIMIC-IV | test
+first care unit,Surgical Intensive Care Unit (SICU),644.0,644 (16.1%),MIMIC-IV,test,,,,16.079900124843945,MIMIC-IV | test
+first care unit,Trauma SICU (TSICU),490.0,490 (12.2%),MIMIC-IV,test,,,,12.234706616729088,MIMIC-IV | test
+era: MIMIC-IV anchor_year_group,2008 - 2010,1197.0,1197 (29.9%),MIMIC-IV,test,,,,29.8876404494382,MIMIC-IV | test
+era: MIMIC-IV anchor_year_group,2011 - 2013,957.0,957 (23.9%),MIMIC-IV,test,,,,23.89513108614232,MIMIC-IV | test
+era: MIMIC-IV anchor_year_group,2014 - 2016,965.0,965 (24.1%),MIMIC-IV,test,,,,24.094881398252184,MIMIC-IV | test
+era: MIMIC-IV anchor_year_group,2017 - 2019,886.0,886 (22.1%),MIMIC-IV,test,,,,22.12234706616729,MIMIC-IV | test
+state at day 7,left ICU alive,3295.0,3295 (82.3%),MIMIC-IV,test,,,,82.27215980024968,MIMIC-IV | test
+state at day 7,died in ICU,186.0,186 (4.6%),MIMIC-IV,test,,,,4.644194756554307,MIMIC-IV | test
+state at day 7,still in ICU (prolonged),524.0,524 (13.1%),MIMIC-IV,test,,,,13.083645443196005,MIMIC-IV | test
+"ICU length of stay, days, median (IQR)",,4005.0,2.3 (1.5-4.1),MIMIC-IV,test,2.2717592592592593,1.4908101851851852,4.146516203703704,,MIMIC-IV | test
+ICU death (any time),yes,256.0,256 (6.4%),MIMIC-IV,test,,,,6.392009987515605,MIMIC-IV | test
+ICU death (any time),no,3749.0,3749 (93.6%),MIMIC-IV,test,,,,93.6079900124844,MIMIC-IV | test
+hospital death after ICU discharge,yes,124.0,124 (3.1%),MIMIC-IV,test,,,,3.0961298377028714,MIMIC-IV | test
+hospital death after ICU discharge,no,3881.0,3881 (96.9%),MIMIC-IV,test,,,,96.90387016229712,MIMIC-IV | test
+alive at hospital discharge,yes,3615.0,3615 (90.3%),MIMIC-IV,test,,,,90.2621722846442,MIMIC-IV | test
+alive at hospital discharge,no,390.0,390 (9.7%),MIMIC-IV,test,,,,9.737827715355806,MIMIC-IV | test
+admission period,overlap-free,2237.0,2237 (55.9%),MIMIC-IV,test,,,,55.85518102372035,MIMIC-IV | test
+admission period,2008-2012 overlap period (estimated),1768.0,1768 (44.1%),MIMIC-IV,test,,,,44.14481897627965,MIMIC-IV | test

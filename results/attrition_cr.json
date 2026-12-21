@@ -1,0 +1,166 @@
+{
+ "mimiciii": {
+  "attrition": [
+   [
+    "ICU stays",
+    61532
+   ],
+   [
+    "Age >= 18",
+    53362
+   ],
+   [
+    "First ICU stay per patient",
+    38538
+   ],
+   [
+    "Valid ICU in/out times",
+    38536
+   ],
+   [
+    "  of which ICU deaths",
+    3225
+   ],
+   [
+    "  of which died in hospital after ICU discharge",
+    1163
+   ],
+   [
+    "  of which alive at hospital discharge (old cohort definition)",
+    34148
+   ],
+   [
+    "  hospital death flagged but no death time recorded (treated as discharged)",
+    0
+   ],
+   [
+    "  ICU deaths with grace 0 h (sensitivity)",
+    3151
+   ],
+   [
+    "  ICU deaths with grace 2 h (sensitivity)",
+    3174
+   ],
+   [
+    "  ICU deaths with grace 24 h (sensitivity)",
+    3403
+   ]
+  ],
+  "landmarks": {
+   "w6h": {
+    "at_risk": 38130,
+    "state7": {
+     "0": 30790,
+     "1": 2166,
+     "2": 5174
+    }
+   },
+   "w12h": {
+    "at_risk": 37680,
+    "state7": {
+     "0": 30572,
+     "1": 1934,
+     "2": 5174
+    }
+   },
+   "w24h": {
+    "at_risk": 32419,
+    "state7": {
+     "0": 25718,
+     "1": 1527,
+     "2": 5174
+    }
+   },
+   "w48h": {
+    "at_risk": 20246,
+    "state7": {
+     "0": 14013,
+     "1": 1059,
+     "2": 5174
+    }
+   }
+  }
+ },
+ "mimiciv": {
+  "attrition": [
+   [
+    "ICU stays",
+    73181
+   ],
+   [
+    "Age >= 18",
+    73181
+   ],
+   [
+    "First ICU stay per patient",
+    50920
+   ],
+   [
+    "Valid ICU in/out times",
+    50920
+   ],
+   [
+    "  of which ICU deaths",
+    3581
+   ],
+   [
+    "  of which died in hospital after ICU discharge",
+    1622
+   ],
+   [
+    "  of which alive at hospital discharge (old cohort definition)",
+    45624
+   ],
+   [
+    "  hospital death flagged but no death time recorded (treated as discharged)",
+    93
+   ],
+   [
+    "  ICU deaths with grace 0 h (sensitivity)",
+    3508
+   ],
+   [
+    "  ICU deaths with grace 2 h (sensitivity)",
+    3530
+   ],
+   [
+    "  ICU deaths with grace 24 h (sensitivity)",
+    3826
+   ]
+  ],
+  "landmarks": {
+   "w6h": {
+    "at_risk": 50286,
+    "state7": {
+     "0": 42525,
+     "1": 2519,
+     "2": 5242
+    }
+   },
+   "w12h": {
+    "at_risk": 48885,
+    "state7": {
+     "0": 41387,
+     "1": 2256,
+     "2": 5242
+    }
+   },
+   "w24h": {
+    "at_risk": 40033,
+    "state7": {
+     "0": 33024,
+     "1": 1767,
+     "2": 5242
+    }
+   },
+   "w48h": {
+    "at_risk": 23536,
+    "state7": {
+     "0": 17146,
+     "1": 1148,
+     "2": 5242
+    }
+   }
+  }
+ }
+}

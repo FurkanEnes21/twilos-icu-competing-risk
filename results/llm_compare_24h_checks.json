@@ -1,0 +1,6 @@
+{
+ "patients_found_in_new_cohort": 1000,
+ "all_hospital_survivors": true,
+ "outcome_identical_to_old_definition": 1000,
+ "n": 1000
+}

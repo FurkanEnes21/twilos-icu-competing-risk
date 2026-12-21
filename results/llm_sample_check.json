@@ -1,0 +1,26 @@
+{
+ "IIItoIV": {
+  "n": 500,
+  "prevalence_sample": 0.116,
+  "prevalence_survivor_population": 0.11502191157707882,
+  "age_mean_sample": 63.3,
+  "age_mean_population": 64.27847118211571,
+  "male_sample": 0.602,
+  "male_population": 0.5699228934376214,
+  "share_overlap_period": 0.452,
+  "cases_with_identical_example_text": 18,
+  "population_n": 36054
+ },
+ "IVtoIII": {
+  "n": 500,
+  "prevalence_sample": 0.142,
+  "prevalence_survivor_population": 0.1412522829870085,
+  "age_mean_sample": 63.478,
+  "age_mean_population": 63.32010062372928,
+  "male_sample": 0.608,
+  "male_population": 0.5730038940004825,
+  "share_overlap_period": 0.432,
+  "cases_with_identical_example_text": 26,
+  "population_n": 29019
+ }
+}
